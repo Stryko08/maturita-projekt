@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  color: #222222;
+}
+
+.test-uvod,
+#aktivny-test,
+#vysledok-testu {
+  max-width: 680px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 25px 30px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.test-uvod h2,
+#aktivny-test h2,
+#vysledok-testu h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #222222;
+}
+
+.test-uvod p,
+#vysledok-testu p {
+  color: #444444;
+}
+
+.cislo-otazky {
+  font-weight: bold;
+  color: #555555;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.text-otazky {
+  font-size: 18px;
+  font-weight: bold;
+  color: #111111;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.zoznam-moznosti {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.moznost-riadok {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background-color: #fafafa;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #222222;
+}
+
+.moznost-riadok:hover {
+  background-color: #efefef;
+}
+
+.moznost-riadok input[type="radio"] {
+  margin: 0;
+  cursor: pointer;
+}
+
+.ovladacie-tlacidla {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  background-color: #e9e9e9;
+  color: #222222;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #dcdcdc;
+}
+
+.btn-sekundarny {
+  background-color: #f7f7f7;
+  color: #333333;
+}
+
+.btn-sekundarny:hover {
+  background-color: #e5e5e5;
+}
+
+.vysledok-skore {
+  font-size: 18px;
+  margin: 16px 0 22px;
+  color: #222222;
+}

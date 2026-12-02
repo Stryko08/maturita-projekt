@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testy – Skupina B | DriveTest</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="testy.css">
+</head>
+<body>
+
+  <header class="lista">
+    <h1>DriveTest</h1>
+    <div class="nav-links">
+      <a href="index.html">Domov</a>
+      <a href="login.html">Prihlásiť sa</a>
+      <a href="vozidla.html">Výcvikové vozidlá</a>
+      <a href="financovanie.html">Financovanie</a>
+      <a href="ucebnica.html">Učebnica</a>
+      <a href="testy.html">Testy</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="testy-sekcia" class="test-box">
+
+      <!-- ÚVOD -->
+      <div id="test-uvod" class="test-uvod">
+        <span class="test-stitok">Skúšobný test • Skupina B</span>
+        <h2>Testy – Skupina B</h2>
+        <img src="https://autoskolaactive.sk/wp-content/uploads/2025/07/traffic-signs.png" alt="Skúšobné testy autoškoly skupina B" class="test-uvod-obrazok">
+        <p>Kliknutím spustíte test, ktorý má vždy presne <strong>40 otázok</strong> náhodne vybraných z databázy.</p>
+        <p class="test-limit"><strong>Časový limit:</strong> 30 minút</p>
+        <p id="stav-banky" class="jemny-text"></p>
+        <form action="testy.php" method="post">
+        <button id="spustit-test-btn" class="btn" type="submit" name="spustit_test" value="1">
+         Spustiť test skupiny B
+      </button>
+     </form>
+      </div>
+
+      
+      <div id="aktivny-test" class="skryte">
+        <div class="test-layout">
+
+          <div class="test-hlavny">
+            <div class="test-hlavicka">
+              <span id="test-progress">Otázka 1 z 40</span>
+              <span id="test-casovac" class="casovac">30:00</span>
+            </div>
+
+            <div class="otazka-riadok">
+              <h3 id="otazka-text"></h3>
+              <span id="otazka-kategoria" class="kategoria-stitek"></span>
+            </div>
+
+            <img id="otazka-obrazok" class="otazka-foto skryte" alt="Obrázok k otázke">
+            <div id="moznosti-list" class="moznosti-grid"></div>
+            <p id="spatna-vazba" class="spatna-vazba"></p>
+
+            <div class="test-akcie">
+              <button id="dalsia-otazka-btn" class="btn" type="button">Ďalšia otázka</button>
+              <button id="ukoncit-test-btn" class="btn btn-sekundarny" type="button">Ukončiť test</button>
+            </div>
+          </div>
+
+          <aside class="test-navigator">
+            <h4>Prehľad otázok</h4>
+            <div id="navigator"></div>
+          </aside>
+
+        </div>
+      </div>
+
+      
+      <div id="test-vysledok" class="skryte">
+        <h3>Výsledok testu</h3>
+        <p id="dovod-konca" class="jemny-text"></p>
+        <p id="skore-text"></p>
+        <button id="spat-na-uvod-btn" class="btn" type="button">Späť na úvod testov</button>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="test.js"></script>
+</body>
+</html>

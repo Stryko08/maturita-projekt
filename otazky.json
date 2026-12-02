@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "otazka": "Aká je najvyššia dovolená rýchlosť v obci?",
+    "moznosti": {
+      "A": "40 km/h",
+      "B": "50 km/h",
+      "C": "60 km/h"
+    },
+    "spravna": "B"
+  },
+  {
+    "id": 2,
+    "otazka": "Kedy je vodič povinný použiť smerové svetlo?",
+    "moznosti": {
+      "A": "Len pri predbiehaní",
+      "B": "Pri zmene smeru jazdy alebo jazdného pruhu",
+      "C": "Len mimo obce"
+    },
+    "spravna": "B"
+  },
+  {
+    "id": 3,
+    "otazka": "Aká je najvyššia dovolená rýchlosť osobného vozidla na diaľnici?",
+    "moznosti": {
+      "A": "110 km/h",
+      "B": "130 km/h",
+      "C": "140 km/h"
+    },
+    "spravna": "B"
+  }
+]
